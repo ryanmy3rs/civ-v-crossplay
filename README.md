@@ -9,7 +9,7 @@ The download includes the app, Swift source, build script, offline tests and lic
 ## Before installing
 
 - Requires Apple silicon, macOS 14 or later, Rosetta and the Steam edition of Civilization V (Aspyr 1.4.2, build 180925) with Brave New World.
-- **Windows multiplayer remains unverified.** Switching and restoring were tested on one Mac. The app is locally signed and has no Apple notarization. macOS may block the download. Keep security protections enabled.
+- Switching and restoring were tested on one Mac. The app is locally signed and has no Apple notarization. macOS may block the download. Keep security protections enabled.
 - The patch backs up two game files, modifies the executable and replaces its signature. No publisher approval has been established. Review the [Civ V license](https://store.steampowered.com/eula/8930_eula_0) and [Steam terms](https://store.steampowered.com/subscriber_agreement/) before use.
 
 ## Switching modes
